@@ -21,6 +21,7 @@ jobs:
           - --branch cn --server cn --filter art
           - --branch voice --server cn --filter audio
           - --branch en --server en --filter art
+          - --branch voice_en --server en --filter audio
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
