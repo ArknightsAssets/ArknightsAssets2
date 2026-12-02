@@ -1,6 +1,6 @@
 {
   "isTrimed": true,
-  "code": 578,
+  "code": 588,
   "aspects": {
     "ZONE_MAP": {
       "permanent_sub_2_zone1": {
@@ -66,6 +66,14 @@
       "act55side_zone3": {
         "resPath": "Activity/[UC]act55side/ZoneMaps/zone_map_act55side_zone3",
         "activity": "act55side"
+      },
+      "act56side_zone1": {
+        "resPath": "Activity/[UC]act56side/ZoneMaps/zone_map_act56side_zone1",
+        "activity": "act56side"
+      },
+      "act56side_zone2": {
+        "resPath": "Activity/[UC]act56side/ZoneMaps/zone_map_act56side_zone2",
+        "activity": "act56side"
       }
     },
     "START_BATTLE_BUTTON": {},
@@ -111,6 +119,14 @@
       "title_shop_act55side": {
         "resPath": "Activity/[UC]act55side/Prefabs/act55side_template_shop",
         "activity": "act55side"
+      },
+      "templateshop_shop_act56side": {
+        "resPath": "Activity/[UC]act56side/Prefabs/act56side_template_shop",
+        "activity": "act56side"
+      },
+      "title_shop_act56side": {
+        "resPath": "Activity/[UC]act56side/Prefabs/act56side_template_shop",
+        "activity": "act56side"
       }
     },
     "BATTLE": {},
@@ -160,6 +176,14 @@
       "act55side_custom_mission_view_holder": {
         "resPath": "Activity/[UC]act55side/Prefabs/act55side_mission_view_holder",
         "activity": "act55side"
+      },
+      "act56side_custom_mission_res_holder": {
+        "resPath": "Activity/[UC]act56side/Prefabs/act56side_mission_view_holder",
+        "activity": "act56side"
+      },
+      "act56side_custom_mission_view_holder": {
+        "resPath": "Activity/[UC]act56side/Prefabs/act56side_mission_view_holder",
+        "activity": "act56side"
       }
     },
     "CUSTOM_ZONE_CONTAINER": {},
